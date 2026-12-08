@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; --paper: #F6F1E7; --ink: #0B1224; --muted: #5c6270; --amber: #B97A12; }
+@media (prefers-color-scheme: dark) { :root { --paper: #0B1224; --ink: #F6F1E7; --muted: #a3a9b6; --amber: #F5A82E; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 -apple-system, "Sukhumvit Set", "Noto Sans Thai", sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 48px 24px 80px; }
+h1, h2 { font-family: Georgia, "Noto Serif Thai", serif; font-weight: 600; }
+h1 { font-size: 34px; margin: 8px 0 4px; }
+h2 { font-size: 21px; margin-top: 32px; }
+.date { color: var(--muted); font-size: 15px; margin-top: 0; }
+a { color: var(--amber); }
+hr { border: 0; border-top: 1px solid color-mix(in srgb, var(--ink) 15%, transparent); margin: 64px 0 40px; }
+li { margin-bottom: 8px; }
